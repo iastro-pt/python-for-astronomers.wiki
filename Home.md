@@ -12,8 +12,8 @@ In this wiki you can find useful information for CAUP's Advanced Course on Pytho
 ~~**Theory Class 2: Python - Numpy**  
 20 November 13:30, Auditorium~~
 
-**Practical Class 1: Basic Syntax, File Input/Output, Numpy**  
-20 November 15:30, Class room
+~~**Practical Class 1: Basic Syntax, File Input/Output, Numpy**  
+20 November 15:30, Class room~~
 
 **Theory Class 3: Python - Matplotlib - Scipy**  
 27 November 13:30, Auditorium
