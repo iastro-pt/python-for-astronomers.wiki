@@ -6,7 +6,7 @@ In this wiki you can find useful information for CAUP's Advanced Course on Pytho
 
 
 #### Schedule
-**Theory Class 1: Python Introduction and basic syntax**, 18 November 13:30, Auditorium
+~~**Theory Class 1: Python Introduction and basic syntax**, 18 November 13:30, Auditorium~~
 
 **Theory Class 2: Python - Numpy**, 20 November 13:30, Auditorium
 
