@@ -1,1 +1,1 @@
-Information about the practical classes
+Daniel's presentation about IPython: [link](http://astro.up.pt/~dandreasen/cookie/master.pdf)
