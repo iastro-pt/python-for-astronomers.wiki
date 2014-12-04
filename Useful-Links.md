@@ -1,0 +1,1 @@
+[Astropy](http://www.astropy.org/): a community effort to develop a single core package for Astronomy in Python and foster interoperability between Python astronomy packages.
