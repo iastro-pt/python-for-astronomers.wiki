@@ -10,4 +10,4 @@ From the second theoretical class
 
 From the third class
 
-* [Slides](https://github.com/j-faria/python-for-astronomers/blob/master/3_Python_Episode3_Scipy.pdf?raw=true)
+* [Slides 3](https://github.com/j-faria/python-for-astronomers/blob/master/3_Python_Episode3_Scipy.pdf?raw=true)
