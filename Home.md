@@ -4,7 +4,7 @@ In this wiki you can find useful information for the Advanced Course on Python.
 
 
 #### Schedule
-**Theory Class 1:**
+**Theory Class 1:**  
 28 October 13:30, Auditorium
 
 **Practical Class 1:**  
