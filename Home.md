@@ -10,11 +10,11 @@ In this wiki you can find useful information for the Advanced Course on Python.
 ~~**Practical Class 1:**  
 28 October 15:00, Class room~~
 
-**Theory Class 2:**  
-3 November 13:30, Auditorium
+~~**Theory Class 2:**  
+3 November 13:30, Auditorium~~
 
-**Practical Class 2:**  
-3 November 15:00, Class room
+~~**Practical Class 2:**  
+3 November 15:00, Class room~~
 
 **Theory Class 3:**  
 10 November 13:30, Auditorium
